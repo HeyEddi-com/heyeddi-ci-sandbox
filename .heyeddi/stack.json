@@ -1,0 +1,35 @@
+{
+  "git": {
+    "preset": "custom",
+    "default_branch": "main",
+    "pr_base": "main",
+    "environments": {
+      "production": "main",
+      "staging": "main"
+    },
+    "worktrees": false,
+    "custom_workflow": "Detected defaults: trunk on main. Rerun @heyeddi-setup to change."
+  },
+  "agent": {
+    "preset": "balanced"
+  },
+  "setup": {
+    "version": 1,
+    "updated": "2026-11-30"
+  },
+  "design": {
+    "taste": "on",
+    "penpot": "auto"
+  },
+  "backlog": {
+    "provider": "local"
+  },
+  "docs": {
+    "provider": "repo",
+    "keep": [
+      "README.md",
+      ".heyeddi/product.md",
+      ".heyeddi/docs/"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "currency": "USD",
+  "change_warn_monthly": 25,
+  "change_error_monthly": 200,
+  "monthly_limit": null,
+  "current_monthly": null,
+  "firestore_reads_per_day_limit": 1000000,
+  "assumptions": {
+    "llm_calls_per_month": 10000,
+    "llm_input_tokens": 2000,
+    "llm_output_tokens": 500,
+    "ci_runs_per_month": 200,
+    "ci_minutes_per_run": 5,
+    "concurrent_clients": 50,
+    "firestore_sessions_per_day": 200,
+    "firestore_docs_per_query": 1000,
+    "firestore_doc_changes_per_day": 5000,
+    "firestore_loop_iterations": 20,
+    "firestore_reads_per_day_warn": 100000
+  },
+  "rates": {}
+}
