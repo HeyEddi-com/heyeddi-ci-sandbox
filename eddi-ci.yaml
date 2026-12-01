@@ -21,9 +21,9 @@ ai_review:
   # `/heyeddi review` still works after the cap.
   validation_max_attempts: 3
   max_auto_reviews_per_pr: 3
-  # Smaller review packs: diff only, one graph hop, no gap-fill wave.
+  # Smaller review packs: diff only, no graph hops, no gap-fill wave.
   related_context: false
-  graph_neighbor_hops: 1
+  graph_neighbor_hops: 0
   coverage_gap_fill: false
   review_scope_mode: auto
   review_presentation_files: false
